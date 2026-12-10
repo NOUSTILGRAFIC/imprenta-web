@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NOU STIL GRAFIC | Impresión Digital y Offset de Calidad</title>
+  <meta name="description" content="NOU STIL GRAFIC - Imprenta profesional en Torrent (València). Impresión offset, digital, gran formato, encuadernación y más. Solicita tu presupuesto sin compromiso."/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* ========== Variables de marca ========== */
+    :root {
+      --magenta: #FF00FF;
+      --magenta-dark: #CC0099;
+      --yellow: #F4D03F;
+      --gray-dark: #0f172a;
+      --gray: #64748b;
+      --gray-light: #f8fafc;
+      --white: #ffffff;
+      --border: #e2e8f0;
+    }
+
+    /* ========== Reset y base ========== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: var(--gray-dark);
+      background: var(--white);
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ========== Utilidades ========== */
+    .container {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .section {
+      padding: 110px 0;
+    }
+    .section-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2.75rem;
+      font-weight: 800;
+      color: var(--gray-dark);
+      text-align: center;
+      margin-bottom: 16px;
+      letter-spacing: -0.5px;
+    }
+    .section-subtitle {
+      text-align: center;
+      color: var(--gray);
+      font-size: 1.15rem;
+      max-width: 720px;
+      margin: 0 auto 80px;
+      font-weight: 400;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 24px;
+    }
+    .badge-magenta { background: #fff0ff; color: var(--magenta); }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.9s ease, transform 0.9s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ========== Header ========== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(226,232,240,0.6);
+    }
+    .top-bar {
+      background: var(--magenta);
+      color: #fff;
+      font-size: 0.75rem;
+      padding: 7px 0;
+      text-align: center;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+    }
+    .top-bar .container { display: flex; justify-content: center; gap: 30px; align-items: center; flex-wrap: wrap; }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+    }
+    .logo {
+      display: flex;
+      justify-content: center;
+    }
+    .logo-img { height: 95px; width: auto; display: block; }
+    .nav-links { display: flex; gap: 36px; align-items: center; }
+    .nav-links a {
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--gray);
+      transition: all 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--magenta); }
+    .menu-toggle { display: none; font-size: 1.6rem; color: var(--magenta); cursor: pointer; }
+
+    /* ========== Hero ========== */
+    .hero {
+      background: linear-gradient(135deg, #fff0ff 0%, #fafafa 50%, #f8fafc 100%);
+      padding: 140px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -10%;
+      left: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(255,0,255,0.08) 0%, transparent 60%);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .hero .container { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+    .hero-content { }
+    .hero-badge { }
+    .hero h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 4rem;
+      font-weight: 800;
+      color: var(--gray-dark);
+      line-height: 1.05;
+      margin-bottom: 24px;
+      letter-spacing: -1.5px;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      color: var(--gray);
+      margin-bottom: 40px;
+      max-width: 520px;
+      font-weight: 400;
+    }
+    .hero-actions { display: flex; gap: 18px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 18px 36px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.35s ease;
+      border: none;
+      font-family: inherit;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--magenta) 0%, var(--magenta-dark) 100%);
+      color: #fff;
+    }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 25px 50px -15px rgba(255,0,255,0.35); }
+    .btn-outline {
+      background: transparent;
+      color: var(--gray-dark);
+      border: 2px solid var(--border);
+    }
+    .btn-outline:hover { border-color: var(--magenta); color: var(--magenta); background: #fff0ff; }
+    .hero-visual {
+      background: var(--white);
+      border-radius: 32px;
+      padding: 70px 50px;
+      box-shadow: 0 30px 60px -15px rgba(0,0,0,0.07);
+      text-align: center;
+      border: 1px solid var(--border);
+      position: relative;
+    }
+    .hero-visual i { font-size: 6rem; color: var(--yellow); margin-bottom: 28px; display: block; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.05)); }
+    .hero-visual h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.9rem; margin-bottom: 14px; color: var(--gray-dark); font-weight: 800; }
+    .hero-visual p { color: var(--gray); max-width: none; margin-bottom: 0; font-size: 1.05rem; }
+
+    /* ========== Servicios ========== */
+    .servicios { background: var(--white); }
+    .grid-servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+    .card-servicio {
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 48px 36px;
+      text-align: center;
+      transition: all 0.4s ease;
+      background: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+    .card-servicio::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--magenta), var(--yellow));
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+      transform-origin: left;
+    }
+    .card-servicio:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 30px 60px -12px rgba(0,0,0,0.06);
+      border-color: #cbd5e1;
+    }
+    .card-servicio:hover::before { transform: scaleX(1); }
+    .card-servicio i {
+      font-size: 3.2rem;
+      color: var(--magenta);
+      margin-bottom: 28px;
+      display: block;
+      filter: drop-shadow(0 4px 6px rgba(255,0,255,0.15));
+    }
+    .card-servicio h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.5rem; margin-bottom: 16px; color: var(--gray-dark); font-weight: 800; }
+    .card-servicio p { font-size: 1rem; color: var(--gray); line-height: 1.8; }
+
+    /* ========== Productos ========== */
+    .productos { background: var(--gray-light); }
+    .grid-productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 26px;
+    }
+    .card-producto {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: all 0.4s ease;
+    }
+    .card-producto:hover { transform: translateY(-6px); box-shadow: 0 25px 50px -12px rgba(0,0,0,0.04); border-color: #cbd5e1; }
+    .prod-img {
+      height: 220px;
+      background: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #94a3b8;
+      font-size: 3.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .prod-info { padding: 26px; text-align: center; }
+    .prod-info h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.25rem; margin-bottom: 10px; color: var(--gray-dark); font-weight: 800; }
+    .prod-info p { font-size: 0.95rem; color: var(--gray); line-height: 1.6; }
+
+    /* ========== Proceso ========== */
+    .proceso { background: var(--white); }
+    .steps {
+      display: flex;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .step {
+      flex: 1;
+      min-width: 250px;
+      text-align: center;
+      padding: 0 14px;
+    }
+    .step-number {
+      width: 64px; height: 64px;
+      background: linear-gradient(135deg, var(--magenta) 0%, var(--magenta-dark) 100%);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      font-weight: 900;
+      margin: 0 auto 26px;
+      box-shadow: 0 10px 20px rgba(255,0,255,0.25);
+    }
+    .step h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.4rem; margin-bottom: 14px; color: var(--gray-dark); font-weight: 800; }
+    .step p { font-size: 1rem; color: var(--gray); line-height: 1.8; }
+
+    /* ========== Presupuesto ========== */
+    .presupuesto { background: var(--gray-light); }
+    .presupuesto .container { max-width: 800px; }
+    .presupuesto-box {
+      background: var(--white);
+      border-radius: 32px;
+      padding: 70px 56px;
+      box-shadow: 0 40px 80px -20px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+    }
+    .presupuesto-box .section-title { text-align: left; margin-bottom: 14px; }
+    .presupuesto-box p {
+      color: var(--gray);
+      margin-bottom: 48px;
+      font-size: 1.1rem;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .form-full { grid-column: 1 / -1; }
+    .form-group { display: flex; flex-direction: column; gap: 12px; }
+    .form-group label { font-size: 0.88rem; font-weight: 700; color: var(--gray-dark); text-transform: uppercase; letter-spacing: 0.05em; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      background: #fff;
+      transition: all 0.25s ease;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--magenta);
+      box-shadow: 0 0 0 4px rgba(255,0,255,0.08);
+    }
+    .form-group textarea { resize: vertical; min-height: 130px; }
+    .checkbox-group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .checkbox-item { display: flex; align-items: center; gap: 14px; cursor: pointer; }
+    .checkbox-item input { width: 20px; height: 20px; accent-color: var(--magenta); }
+    .checkbox-item label { font-weight: 600; font-size: 0.98rem; color: var(--gray-dark); margin: 0; }
+    .form-note {
+      font-size: 0.78rem;
+      color: var(--gray);
+      margin-top: 6px;
+    }
+    .form-message {
+      margin-top: 28px;
+      padding: 20px;
+      border-radius: 12px;
+      display: none;
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+    .form-message.success { background: #f0fdf4; color: #14532d; border: 1px solid #bbf7d0; }
+    .form-message.error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+    /* ========== Contacto ========== */
+    .contacto { background: var(--white); }
+    .grid-contacto {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+    }
+    .contacto-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 2.2rem; font-weight: 800; color: var(--gray-dark); margin-bottom: 14px; }
+    .contacto p { color: var(--gray); margin-bottom: 48px; font-size: 1.1rem; }
+    .info-item {
+      display: flex;
+      gap: 22px;
+      margin-bottom: 32px;
+      align-items: flex-start;
+    }
+    .info-item i {
+      width: 52px; height: 52px;
+      background: #fff0ff;
+      color: var(--magenta);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+      box-shadow: 0 8px 16px rgba(255,0,255,0.12);
+    }
+    .info-item div h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.15rem; margin-bottom: 8px; color: var(--gray-dark); font-weight: 800; }
+    .info-item div p { font-size: 1rem; color: var(--gray); line-height: 1.7; margin: 0; }
+
+    .map-container {
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.04);
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 380px;
+      display: block;
+    }
+
+    /* ========== Footer ========== */
+    footer {
+      background: var(--gray-dark);
+      color: #94a3b8;
+      padding: 90px 0 35px;
+      border-top: 1px solid rgba(226,232,240,0.1);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 70px;
+      margin-bottom: 70px;
+    }
+    .footer-col h4 { color: #fff; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.15rem; margin-bottom: 28px; font-weight: 800; }
+    .footer-col ul li { margin-bottom: 16px; }
+    .footer-col ul li a { color: #94a3b8; font-size: 0.98rem; transition: color 0.2s ease; }
+    .footer-col ul li a:hover { color: var(--yellow); }
+    .footer-logo { margin-bottom: 24px; }
+    .footer-logo .logo-img { height: 65px; width: auto; }
+    .footer-col p { font-size: 0.98rem; line-height: 1.8; }
+    .footer-bottom {
+      border-top: 1px solid rgba(226,232,240,0.1);
+      padding-top: 35px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+
+    /* ========== Responsive ========== */
+    @media (max-width: 900px) {
+      .hero .container { grid-template-columns: 1fr; gap: 50px; text-align: center; }
+      .hero-actions { justify-content: center; }
+      .hero-visual { order: -1; padding: 50px 30px; }
+      .hero h1 { font-size: 3rem; }
+      .hero p { margin: 0 auto 36px; }
+      .nav-links { display: none; }
+      .menu-toggle { display: block; }
+      .nav-links.active {
+        display: flex;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 35px 24px;
+        gap: 22px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 12px 40px rgba(0,0,0,0.04);
+      }
+      .grid-contacto { grid-template-columns: 1fr; gap: 50px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 50px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .presupuesto-box { padding: 50px 30px; }
+      .section { padding: 80px 0; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 2.4rem; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-visual { padding: 35px 20px; }
+      .hero-visual i { font-size: 4.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="top-bar">
+    <div class="container">
+      <span><i class="fas fa-phone"></i> 961554099</span>
+      <span><i class="fas fa-envelope"></i> stilgrafic@hotmail.com</span>
+      <span><i class="fas fa-clock"></i> Lun - Vie: 08:00 - 14:00 hrs</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo"><img src="logo.png" alt="NOU STIL GRAFIC" class="logo-img" /></a>
+        <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#presupuesto">Presupuesto</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="hero-content fade-in">
+        <span class="badge badge-magenta">Impresión profesional</span>
+        <h1>Tu imprenta de confianza.<br>Calidad en cada impresión</h1>
+        <p>Desde tarjetas de visita hasta gran formato. Impresión offset y digital con acabados premium y entrega rápida.</p>
+        <div class="hero-actions">
+          <a href="#presupuesto" class="btn btn-primary">Solicitar presupuesto</a>
+          <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in" style="transition-delay:0.2s;">
+        <i class="fas fa-print"></i>
+        <h3>Listos para imprimir</h3>
+        <p>Asesoría personalizada para tu proyecto gráfico</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <h2 class="section-title">Nuestros servicios</h2>
+      <p class="section-subtitle">Ofrecemos soluciones de impresión para todo tipo de necesidades, con la mejor calidad del mercado.</p>
+      <div class="grid-servicios">
+        <div class="card-servicio fade-in">
+          <i class="fas fa-layer-group"></i>
+          <h3>Impresión Offset</h3>
+          <p>Ideal para tiradas grandes con la máxima calidad de color y detalle.</p>
+        </div>
+        <div class="card-servicio fade-in" style="transition-delay:0.1s;">
+          <i class="fas fa-desktop"></i>
+          <h3>Impresión Digital</h3>
+          <p>Cortas tiradas, entrega rápida y personalización de datos variables.</p>
+        </div>
+        <div class="card-servicio fade-in" style="transition-delay:0.2s;">
+          <i class="fas fa-expand"></i>
+          <h3>Gran Formato</h3>
+          <p>Carteles, lonas, rótulos y banners para publicidad exterior e interior.</p>
+        </div>
+        <div class="card-servicio fade-in" style="transition-delay:0.3s;">
+          <i class="fas fa-book"></i>
+          <h3>Encuadernación</h3>
+          <p>Libros, tesis, carpetas y catálogos con distintos tipos de acabado.</p>
+        </div>
+        <div class="card-servicio fade-in" style="transition-delay:0.4s;">
+          <i class="fas fa-cut"></i>
+          <h3>Troquelado y Plegado</h3>
+          <p>Formas personalizadas, dípticos, trípticos y packaging a medida.</p>
+        </div>
+        <div class="card-servicio fade-in" style="transition-delay:0.5s;">
+          <i class="fas fa-pen-ruler"></i>
+          <h3>Diseño Gráfico</h3>
+          <p>Asesoría y maquetación de tus archivos para impresión perfecta.</p>
+        </div>
+        <div class="card-servicio fade-in" style="transition-delay:0.6s;">
+          <i class="fas fa-building"></i>
+          <h3>Imagen corporativa</h3>
+          <p>Construimos la imagen de tu empresa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Productos -->
+  <section class="productos" id="productos">
+    <div class="container">
+      <h2 class="section-title">Productos más solicitados</h2>
+      <p class="section-subtitle">Descubre algunos de los productos que puedes imprimir con nosotros.</p>
+      <div class="grid-productos">
+        <div class="card-producto fade-in">
+          <div class="prod-img"><i class="fas fa-id-card"></i></div>
+          <div class="prod-info">
+            <h3>Tarjetas de visita</h3>
+            <p>Diferentes tamaños y acabados.</p>
+          </div>
+        </div>
+        <div class="card-producto fade-in" style="transition-delay:0.1s;">
+          <div class="prod-img"><i class="fas fa-fly"></i></div>
+          <div class="prod-info">
+            <h3>Flyers y dípticos</h3>
+            <p>Para promocionar tu negocio o evento.</p>
+          </div>
+        </div>
+        <div class="card-producto fade-in" style="transition-delay:0.2s;">
+          <div class="prod-img"><i class="fas fa-image"></i></div>
+          <div class="prod-info">
+            <h3>Carteles y afiches</h3>
+            <p>Impresión en distintos formatos y materiales.</p>
+          </div>
+        </div>
+        <div class="card-producto fade-in" style="transition-delay:0.3s;">
+          <div class="prod-img"><i class="fas fa-store"></i></div>
+          <div class="prod-info">
+            <h3>Rótulos y letreros</h3>
+            <p>Señalética y publicidad para tu local.</p>
+          </div>
+        </div>
+        <div class="card-producto fade-in" style="transition-delay:0.4s;">
+          <div class="prod-img"><i class="fas fa-envelope"></i></div>
+          <div class="prod-info">
+            <h3>Sobres y papelería</h3>
+            <p>Identidad corporativa completa.</p>
+          </div>
+        </div>
+        <div class="card-producto fade-in" style="transition-delay:0.5s;">
+          <div class="prod-img"><i class="fas fa-book-reader"></i></div>
+          <div class="prod-info">
+            <h3>Libros y revistas</h3>
+            <p>Encuadernación profesional y alta calidad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proceso -->
+  <section class="proceso" id="proceso">
+    <div class="container">
+      <h2 class="section-title">Cómo solicitar tu impresión</h2>
+      <p class="section-subtitle">Un proceso sencillo, rápido y sin complicaciones.</p>
+      <div class="steps">
+        <div class="step fade-in">
+          <div class="step-number">1</div>
+          <h3>Presupuesto</h3>
+          <p>Llena el formulario con los detalles de tu proyecto.</p>
+        </div>
+        <div class="step fade-in" style="transition-delay:0.1s;">
+          <div class="step-number">2</div>
+          <h3>Diseño</h3>
+          <p>Aprobamos el arte final antes de imprimir.</p>
+        </div>
+        <div class="step fade-in" style="transition-delay:0.2s;">
+          <div class="step-number">3</div>
+          <h3>Impresión</h3>
+          <p>Producción con maquinaria de última generación.</p>
+        </div>
+        <div class="step fade-in" style="transition-delay:0.3s;">
+          <div class="step-number">4</div>
+          <h3>Entrega</h3>
+          <p>Te entregamos tu pedido en mano (Solo zona Valencia y área metropolitana, resto envío mensajería)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de presupuesto -->
+  <section class="presupuesto" id="presupuesto">
+    <div class="container">
+      <div class="presupuesto-box fade-in">
+        <h2 class="section-title">Solicita tu presupuesto</h2>
+        <p>Cuéntanos qué necesitas y te enviaremos una cotización sin compromiso.</p>
+        <form id="formPresupuesto" action="https://formspree.io/f/xeakajwo" method="POST">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Nombre completo</label>
+              <input type="text" name="nombre" placeholder="Juan Pérez" required />
+            </div>
+            <div class="form-group">
+              <label>Correo electrónico</label>
+              <input type="email" name="email" placeholder="juan@ejemplo.com" required />
+            </div>
+            <div class="form-group">
+              <label>Teléfono</label>
+              <input type="tel" name="telefono" placeholder="961554099" required />
+            </div>
+            <div class="form-group">
+              <label>Tipo de impresión</label>
+              <select name="tipoImpresion" required>
+                <option value="">Selecciona una opción</option>
+                <option>Impresión Offset</option>
+                <option>Impresión Digital</option>
+                <option>Gran formato</option>
+                <option>Serigrafía</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Producto</label>
+              <select name="producto" required>
+                <option value="">Selecciona un producto</option>
+                <option>Tarjetas de visita</option>
+                <option>Flyers / dípticos</option>
+                <option>Carteles / afiches</option>
+                <option>Rótulos y letreros</option>
+                <option>Sobres y papelería</option>
+                <option>Libros / revistas</option>
+                <option>Calendarios</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Cantidad</label>
+              <input type="number" name="cantidad" min="1" placeholder="Ej: 500" required />
+            </div>
+            <div class="form-group">
+              <label>Colores</label>
+              <select name="colores">
+                <option value="4 colores (CMYK)">4 colores (CMYK)</option>
+                <option value="1 tinta">1 tinta</option>
+                <option value="2 tintas">2 tintas</option>
+                <option value="Blanco y negro">Blanco y negro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="checkbox-group">
+            <label style="margin-bottom:6px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em;">Acabados adicionales (opcional)</label>
+            <label class="checkbox-item"><input type="checkbox" name="acabados" value="Plastificado"> Plastificado</label>
+            <label class="checkbox-item"><input type="checkbox" name="acabados" value="Troquelado"> Troquelado</label>
+            <label class="checkbox-item"><input type="checkbox" name="acabados" value="Encuadernación"> Encuadernación</label>
+            <label class="checkbox-item"><input type="checkbox" name="acabados" value="Plegado"> Plegado</label>
+            <label class="checkbox-item"><input type="checkbox" name="acabados" value="Barniz UV"> Barniz UV</label>
+          </div>
+
+          <div class="form-group form-full">
+            <label>Mensaje o detalles adicionales</label>
+            <textarea name="mensaje" placeholder="Dimensiones, tipo de papel, referencias, etc."></textarea>
+          </div>
+
+          <div class="form-group form-full">
+            <label>Adjuntar archivo (diseño, logotipo, referencia)</label>
+            <input type="file" name="archivo" accept=".pdf,.ai,.eps,.psd,.jpg,.jpeg,.png" />
+            <p class="form-note">Formatos aceptados: PDF, AI, EPS, PSD, JPG, PNG. Máximo 20 MB.</p>
+          </div>
+
+          <div class="form-message" id="formMessage"></div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%; margin-top:12px;">
+            Enviar solicitud <i class="fas fa-paper-plane" style="margin-left:8px;"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="grid-contacto">
+        <div>
+          <h2 class="contacto-title">Contáctanos</h2>
+          <p>Visítanos en nuestra imprenta o escríbenos para resolver cualquier duda.</p>
+
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h3>Dirección</h3>
+              <p>Carretera Masia del Juez 121<br>46909 Torrent (València)</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h3>Teléfono</h3>
+              <p>961554099</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h3>Correo</h3>
+              <p>stilgrafic@hotmail.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h3>Horario</h3>
+              <p>Lunes a viernes: 08:00 - 14:00 hrs</p>
+            </div>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d385.166074375015!2d-0.4963956703126288!3d39.43930447098156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd60510367c9c2f7%3A0x9ce1ec509387640f!2sNou%20Stil%20Gr%C3%A0fic!5e0!3m2!1ses-419!2ses!4v1796941405869!5m2!1ses-419!2ses"
+            width="100%"
+            height="380"
+            style="border:0; border-radius: 12px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo"><img src="logo.png" alt="NOU STIL GRAFIC" class="logo-img" /></div>
+          <p>Impresión digital y offset de alta calidad para empresas y particulares. Asesoría personalizada y entrega puntual.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Enlaces rápidos</h4>
+          <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#presupuesto">Presupuesto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Productos destacados</h4>
+          <ul>
+            <li><a href="#">Tarjetas de visita</a></li>
+            <li><a href="#">Flyers</a></li>
+            <li><a href="#">Carteles</a></li>
+            <li><a href="#">Encuadernación</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:961554099"><i class="fas fa-phone"></i> 961554099</a></li>
+            <li><a href="mailto:stilgrafic@hotmail.com"><i class="fas fa-envelope"></i> stilgrafic@hotmail.com</a></li>
+            <li><a href="#"><i class="fas fa-map-marker-alt"></i> Carretera Masia del Juez 121, Torrent (València)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NOU STIL GRAFIC. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ========== Menú móvil ========== */
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      const icon = menuToggle.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-times');
+    });
+
+    // Cerrar menú al hacer clic en un enlace
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        const icon = menuToggle.querySelector('i');
+        icon.classList.add('fa-bars');
+        icon.classList.remove('fa-times');
+      });
+    });
+
+    /* ========== Header scroll ========== */
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.style.boxShadow = '0 4px 24px rgba(0,0,0,0.05)';
+      } else {
+        header.style.boxShadow = 'none';
+      }
+    });
+
+    /* ========== Animación al hacer scroll ========== */
+    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -80px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    /* ========== Formulario de presupuesto ========== */
+    const form = document.getElementById('formPresupuesto');
+    const message = document.getElementById('formMessage');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      // Validación básica
+      let isValid = true;
+      const requiredFields = form.querySelectorAll('[required]');
+      requiredFields.forEach(field => {
+        if (!field.value.trim()) {
+          isValid = false;
+          field.style.borderColor = '#ef4444';
+        } else {
+          field.style.borderColor = '#e2e8f0';
+        }
+      });
+
+      if (!isValid) {
+        showMessage('Por favor completa todos los campos obligatorios.', 'error');
+        return;
+      }
+
+      const btn = form.querySelector('button[type="submit"]');
+      const originalText = btn.innerHTML;
+      btn.innerHTML = 'Enviando... <i class="fas fa-circle-notch fa-spin" style="margin-left:8px;"></i>';
+      btn.disabled = true;
+
+      const formData = new FormData(form);
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+          showMessage('¡Gracias! Tu solicitud de presupuesto ha sido enviada. Te contactaremos muy pronto.', 'success');
+          form.reset();
+        } else {
+          throw new Error('Error al enviar');
+        }
+      } catch (err) {
+        showMessage('Hubo un error al enviar. Intenta nuevamente o escríbenos directamente a stilgrafic@hotmail.com', 'error');
+      } finally {
+        btn.innerHTML = originalText;
+        btn.disabled = false;
+      }
+    });
+
+    function showMessage(text, type) {
+      message.textContent = text;
+      message.className = `form-message ${type}`;
+      message.style.display = 'block';
+      setTimeout(() => { message.style.display = 'none'; }, 7000);
+    }
+
+    /* ========== Smooth scroll para enlaces internos ========== */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
