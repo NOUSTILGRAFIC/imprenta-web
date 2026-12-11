@@ -189,17 +189,20 @@
     }
     .btn-outline:hover { border-color: var(--magenta); color: var(--magenta); background: #fff0ff; }
     .hero-visual {
-      background: var(--white);
+      background: var(--gray-dark);
       border-radius: 32px;
-      padding: 70px 50px;
       box-shadow: 0 30px 60px -15px rgba(0,0,0,0.07);
-      text-align: center;
       border: 1px solid var(--border);
       position: relative;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
     }
-    .hero-visual i { font-size: 6rem; color: var(--yellow); margin-bottom: 28px; display: block; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.05)); }
-    .hero-visual h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.9rem; margin-bottom: 14px; color: var(--gray-dark); font-weight: 800; }
-    .hero-visual p { color: var(--gray); max-width: none; margin-bottom: 0; font-size: 1.05rem; }
+    .hero-visual video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
 
     /* ========== Servicios ========== */
     .servicios { background: var(--white); }
@@ -442,7 +445,7 @@
     @media (max-width: 900px) {
       .hero .container { grid-template-columns: 1fr; gap: 50px; text-align: center; }
       .hero-actions { justify-content: center; }
-      .hero-visual { order: -1; padding: 50px 30px; }
+      .hero-visual { order: -1; }
       .hero h1 { font-size: 3rem; }
       .hero p { margin: 0 auto 36px; }
       .nav-links { display: none; }
@@ -469,8 +472,7 @@
     @media (max-width: 480px) {
       .hero h1 { font-size: 2.4rem; }
       .footer-grid { grid-template-columns: 1fr; }
-      .hero-visual { padding: 35px 20px; }
-      .hero-visual i { font-size: 4.5rem; }
+      .hero-visual { border-radius: 20px; }
     }
   </style>
 </head>
@@ -515,9 +517,10 @@
         </div>
       </div>
       <div class="hero-visual fade-in" style="transition-delay:0.2s;">
-        <i class="fas fa-print"></i>
-        <h3>Listos para imprimir</h3>
-        <p>Asesoría personalizada para tu proyecto gráfico</p>
+        <video autoplay muted loop playsinline preload="metadata" poster="video-poster.jpg" aria-label="Video de productos de imprenta de NOU STIL GRAFIC">
+          <source src="video1.mp4" type="video/mp4">
+          Tu navegador no soporta la reproducción de video.
+        </video>
       </div>
     </div>
   </section>
