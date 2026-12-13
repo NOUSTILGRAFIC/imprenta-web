@@ -566,7 +566,7 @@
 .legales{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;margin:12px 0}
 .legales .legal{color:white;padding:6px 0}
 .footer-bottom p{color:#cbd5e1}
-.aviso{padding:18px;background:#faf5fa;border-left:4px solid #ae1684;font-size:.92rem;line-height:1.65;color:#34323f;margin:18px 0;overflow-wrap:anywhere}
+.presupuesto-box .aviso{font-size:.875rem;line-height:1.55;color:#475569;margin:12px 0 0;text-align:center;overflow-wrap:anywhere}.aviso .legal{font-size:inherit;line-height:inherit}
 .aviso a,.contenido a{color:#851066;text-decoration:underline}
 dialog{margin:auto;padding:0;border:0;border-radius:20px;max-height:86dvh;width:min(92vw,720px);color:#252738;overscroll-behavior:contain}
 dialog::backdrop{background:#12172ac2}
@@ -890,11 +890,10 @@ body:has(dialog[open]){overflow:hidden}
 
           <div class="form-message" id="formMessage" role="status"></div>
 
-          <div class="aviso"><strong>Protección de datos</strong><br>
-Nou Stil Grafic, S.L. usará tus datos para preparar y responder a tu presupuesto, a petición tuya o por interés legítimo si representas a una empresa. Si no lo aceptas, conservaremos la solicitud hasta 12 meses desde la última comunicación. Formspree procesa los envíos en EE. UU. Puedes ejercer tus derechos de acceso, rectificación, supresión y otros en <a href="mailto:stilgrafic@hotmail.com">stilgrafic@hotmail.com</a>.<br><button type="button" class="legal" aria-haspopup="dialog" aria-controls="privacidad" data-doc="privacidad">Política de privacidad</button></div>
-          <button type="submit" class="btn btn-primary" style="width:100%; margin-top:12px;">
+          <button type="submit" aria-describedby="info-privacidad" class="btn btn-primary" style="width:100%; margin-top:12px;">
             Enviar solicitud <i class="fas fa-paper-plane" style="margin-left:8px;"></i>
           </button>
+          <p class="aviso" id="info-privacidad">Nou Stil Grafic, S.L. tratará tus datos para gestionar tu presupuesto. Puedes ejercer tus derechos de protección de datos. Consulta nuestra <button type="button" class="legal" aria-haspopup="dialog" aria-controls="privacidad" data-doc="privacidad">Política de privacidad</button>.</p>
         </form>
         </div>
       </div>
