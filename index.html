@@ -577,6 +577,18 @@ body:has(dialog[open]){overflow:hidden}
 .contenido{padding:18px 6% 34px;line-height:1.7;overflow-wrap:anywhere}
 .contenido h3{margin:20px 0 6px;font-size:1.08rem;color:#891466}
 .contenido p{margin:0 0 12px}
+ 
+#ns-banner[hidden]{display:none}
+#ns-banner{position:fixed;z-index:1100;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(920px,calc(100% - 32px));max-height:80dvh;overflow:auto;display:flex;align-items:center;gap:24px;padding:22px 26px;background:white;color:#232638;border:1px solid #e6e3e8;border-radius:20px;box-shadow:0 6px 40px #10162a30;text-align:left}
+#ns-banner h2{font:800 1.1rem/1.35 'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em;color:#222536;margin:0 0 6px}
+#ns-banner h2:before{content:"";display:inline-block;width:10px;height:10px;background:#c09;border-radius:50%;margin-right:9px}
+#ns-banner p{font:400 .9rem/1.5 Inter,sans-serif;margin:0;color:#46475a}
+#ns-banner .legal{font-size:inherit;line-height:inherit}
+.ns-actions{display:flex;flex-wrap:wrap;gap:10px;flex-shrink:0}
+.ns-actions button{flex:1;cursor:pointer;background:#91116d;color:white;border:0;border-radius:24px;font:700 .93rem/1.35 Inter,sans-serif;min-height:44px;padding:10px 20px}
+.ns-actions button:hover{background:#680a4f}
+#ns-banner button:focus-visible{outline:3px solid #262435;outline-offset:3px}
+@media(max-width:780px){#ns-banner{display:block;width:calc(100% - 24px);padding:18px;bottom:max(12px,env(safe-area-inset-bottom))}.ns-actions{margin-top:14px}.ns-actions button{padding:10px 8px}}
 </style>
 </head>
 <body>
@@ -982,7 +994,7 @@ body:has(dialog[open]){overflow:hidden}
         </div>
       </div>
       <div class="footer-bottom">
-        <div class="legales"><button type="button" class="legal" aria-haspopup="dialog" aria-controls="legal" data-doc="legal">Aviso legal</button><button type="button" class="legal" aria-haspopup="dialog" aria-controls="privacidad" data-doc="privacidad">Política de privacidad</button><button type="button" class="legal" aria-haspopup="dialog" aria-controls="cookies" data-doc="cookies">Política de cookies</button></div><p>&copy; 2026 Nou Stil Grafic, S.L. · NIF B96225206. Todos los derechos reservados.</p>
+        <div class="legales"><button type="button" class="legal" id="ns-preferencias" aria-controls="ns-banner" hidden>Configurar cookies</button><button type="button" class="legal" aria-haspopup="dialog" aria-controls="legal" data-doc="legal">Aviso legal</button><button type="button" class="legal" aria-haspopup="dialog" aria-controls="privacidad" data-doc="privacidad">Política de privacidad</button><button type="button" class="legal" aria-haspopup="dialog" aria-controls="cookies" data-doc="cookies">Política de cookies</button></div><p>&copy; 2026 Nou Stil Grafic, S.L. · NIF B96225206. Todos los derechos reservados.</p>
       </div>
     </div>
   </footer>
@@ -997,8 +1009,8 @@ body:has(dialog[open]){overflow:hidden}
 <h3>Transferencias internacionales</h3><p>Formspree aloja el servicio en Estados Unidos y declara utilizar cláusulas contractuales tipo de la Comisión Europea como encargado. Puedes consultar su <a href="https://formspree.io/security/" target="_blank" rel="noreferrer">información de seguridad</a>. GitHub y Microsoft también pueden tratar datos fuera del Espacio Económico Europeo. Consulta sus avisos de <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">GitHub</a> y <a href="https://privacy.microsoft.com/es-es/privacystatement" target="_blank" rel="noreferrer">Microsoft</a>. Puedes pedirnos información y copia de las garantías aplicables por correo.</p>
 <h3>Cuánto tiempo los conservamos</h3><p>Si no aceptas el presupuesto, conservamos los datos de la solicitud hasta 12 meses desde nuestra última comunicación sobre ese presupuesto. Eliminaremos antes los archivos que dejen de ser necesarios. Si lo aceptas, usaremos los datos necesarios para ejecutar el pedido y cumplir las obligaciones fiscales y contables. Cuando proceda, los datos quedarán bloqueados durante los plazos legales de responsabilidad y después se destruirán.</p>
 <h3>Cómo ejercer tus derechos</h3><p>Escribe a <a href="mailto:stilgrafic@hotmail.com">stilgrafic@hotmail.com</a> o al domicilio indicado para solicitar acceso, rectificación, supresión, limitación, oposición o portabilidad cuando corresponda. Puedes oponerte al tratamiento basado en interés legítimo por motivos relacionados con tu situación. También puedes reclamar ante la <a href="https://www.aepd.es/" target="_blank" rel="noreferrer">Agencia Española de Protección de Datos</a>.</p><small>Actualizado el 13 de diciembre de 2026</small></div></dialog><dialog id="cookies" aria-labelledby="tit-cookies"><div class="legalhead"><h2 id="tit-cookies">Política de cookies</h2><button type="button" autofocus onclick="this.closest('dialog').close()">Cerrar</button></div><div class="contenido"><p>Las cookies son pequeños archivos que un sitio puede guardar en tu navegador. Otras tecnologías permiten guardar o consultar información en el dispositivo.</p>
-<h3>Al visitar esta página</h3><p>El código de esta web no instala cookies propias ni incorpora herramientas de analítica o publicidad. Las fuentes, los iconos y el vídeo se sirven desde el propio sitio. El alojamiento puede registrar datos de conexión para proteger el servicio.</p>
-<h3>Servicios externos</h3><p>El mapa no se carga al visitar la web. Si abres Google Maps se aplicará la <a href="https://policies.google.com/technologies/cookies?hl=es" target="_blank" rel="noreferrer">política de cookies de Google</a>. El formulario conecta con Formspree al enviar la solicitud. Puedes consultar los detalles en nuestra política de privacidad.</p>
+<h3>Al visitar esta página</h3><p>Esta web no utiliza cookies de analítica ni de publicidad. Puedes navegar y pedir presupuesto sin aceptar cookies. Las fuentes, los iconos y el vídeo se sirven desde el propio sitio. El alojamiento puede registrar datos de conexión para proteger el servicio.</p>
+<h3>Cookie de preferencia</h3><p>Si pulsas «Aceptar», guardamos una cookie propia llamada <strong>ns_aviso_v1</strong> con el valor «1» durante seis meses en este navegador. Solo sirve para ocultar el aviso. No contiene un identificador individual. Si pulsas «Rechazar», cerramos el aviso sin guardar tu elección y volverá a aparecer al recargar la página.</p><p>Puedes retirar tu consentimiento en cualquier momento desde «Configurar cookies», al pie de la página. Pulsa «Rechazar» para borrar la cookie y seguir navegando.</p><h3>Servicios externos</h3><p>El mapa no se carga al visitar la web. Si abres Google Maps se aplicará la <a href="https://policies.google.com/technologies/cookies?hl=es" target="_blank" rel="noreferrer">política de cookies de Google</a>. El formulario conecta con Formspree al enviar la solicitud. Puedes consultar los detalles en nuestra política de privacidad.</p>
 <h3>Opciones del navegador</h3><p>Puedes revisar, bloquear o eliminar los datos almacenados desde los ajustes de privacidad de tu navegador. Para consultas, escribe a <a href="mailto:stilgrafic@hotmail.com">stilgrafic@hotmail.com</a>.</p><small>Actualizado el 13 de diciembre de 2026</small></div></dialog><script>
 document.querySelectorAll('[data-doc]').forEach(b=>b.onclick=()=>{
  const d=document.getElementById(b.dataset.doc); d.showModal(); d.scrollTop=0;
@@ -1166,5 +1178,41 @@ document.querySelectorAll('[data-doc]').forEach(b=>b.onclick=()=>{
       });
     });
   </script>
+<aside id="ns-banner" aria-labelledby="ns-titulo" hidden>
+  <div><h2 id="ns-titulo">Preferencias de cookies</h2>
+  <p>¿Nos permites guardar una cookie para ocultar este aviso durante seis meses? Si la rechazas, volverá a aparecer al recargar la página. No usamos cookies de publicidad ni de análisis. <button class="legal" type="button" id="ns-leer" aria-haspopup="dialog" aria-controls="cookies">Política de cookies</button></p></div>
+  <div class="ns-actions"><button type="button" id="ns-rechazar">Rechazar</button><button type="button" id="ns-aceptar">Aceptar</button></div>
+</aside>
+<script>
+(() => {
+ const byId = id => document.getElementById(id);
+ const banner = byId('ns-banner'), settings = byId('ns-preferencias');
+ const key = 'ns_aviso_v1';
+ const path = location.pathname.replace(/[^/]*$/, '');
+ const attrs = '; Path=' + encodeURI(path).replace(/;/g,'%3B') + '; SameSite=Lax' + (location.protocol==='https:' ? '; Secure' : '');
+ let openedFromFooter=false;
+ function choose(accept){
+   const expiry=new Date();
+   const day=expiry.getUTCDate();
+   expiry.setUTCDate(1);
+   expiry.setUTCMonth(expiry.getUTCMonth()+7,0);
+   expiry.setUTCDate(Math.min(day,expiry.getUTCDate()));
+   try {
+     document.cookie=key+'='+(accept?'1; Expires='+expiry.toUTCString():'; Max-Age=0')+attrs;
+   } catch {}
+   banner.hidden=true;
+   if(openedFromFooter) settings.focus({preventScroll:true});
+ }
+ byId('ns-leer').onclick=()=>{const d=byId('cookies');d.showModal();d.scrollTop=0;};
+ byId('ns-aceptar').onclick=()=>choose(true);
+ byId('ns-rechazar').onclick=()=>choose(false);
+ settings.hidden=false;
+ settings.onclick=()=>{openedFromFooter=true;banner.hidden=false;byId('ns-leer').focus({preventScroll:true});};
+ banner.onkeydown=e=>{if(e.key==='Escape'){banner.hidden=true;if(openedFromFooter)settings.focus();}};
+ let saved=false;
+ try{saved=document.cookie.split(';').some(c=>c.trim()===key+'=1');}catch{}
+ banner.hidden=saved;
+})();
+</script>
 </body>
 </html>
