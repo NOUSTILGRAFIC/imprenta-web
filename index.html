@@ -589,6 +589,13 @@ body:has(dialog[open]){overflow:hidden}
 .ns-actions button:hover{background:#680a4f}
 #ns-banner button:focus-visible{outline:3px solid #262435;outline-offset:3px}
 @media(max-width:780px){#ns-banner{display:block;width:calc(100% - 24px);padding:18px;bottom:max(12px,env(safe-area-inset-bottom))}.ns-actions{margin-top:14px}.ns-actions button{padding:10px 8px}}
+.ns-table{width:100%;border-collapse:collapse;font-size:.92rem;margin:14px 0}
+.ns-table caption{text-align:left;font-weight:700;padding-bottom:8px}
+.ns-table th,.ns-table td{text-align:left;vertical-align:top;padding:9px;border-bottom:1px solid #ddd}
+.ns-table th{background:#faf4f9;width:32%}
+#ns-banner #ns-estado{font-weight:600;margin-top:8px}
+#ns-banner #ns-borrar{font-size:.875rem}
+#ns-banner [hidden]{display:none}
 </style>
 </head>
 <body>
@@ -1000,17 +1007,49 @@ body:has(dialog[open]){overflow:hidden}
   </footer>
 <dialog id="legal" aria-labelledby="tit-legal"><div class="legalhead"><h2 id="tit-legal">Aviso legal</h2><button type="button" autofocus onclick="this.closest('dialog').close()">Cerrar</button></div><div class="contenido"><h3>Titular de la web</h3><p>Nou Stil Grafic, S.L. · NIF B96225206<br>Carretera Masia del Juez, 121, 46909 Torrent (València), España.<br><a href="mailto:stilgrafic@hotmail.com">stilgrafic@hotmail.com</a> · <a href="tel:+34961554099">961 554 099</a></p>
 <p>Registro Mercantil de Valencia. <br>Identificador registral único de la sociedad (IRUS) <strong>1000134694264</strong>.</p>
-<h3>Solicitudes de presupuesto</h3><p>En esta web puedes consultar servicios de impresión y solicitar un presupuesto sin compromiso. El envío del formulario no formaliza un pedido ni genera una obligación de pago. Antes de confirmar un trabajo, revisa el presupuesto, los acabados, la entrega y las condiciones aplicables.</p>
-<h3>Diseños y contenidos</h3><p>Los textos, imágenes, vídeos y marcas pertenecen a sus titulares. Para reutilizarlos necesitas autorización, salvo los usos permitidos por ley. Envía únicamente archivos que tengas derecho a compartir para su valoración. El envío no nos autoriza a publicarlos como muestras.</p>
-<h3>Enlaces externos</h3><p>El enlace de ubicación abre Google Maps. Una vez allí se aplican las condiciones de ese servicio.</p><small>Actualizado el 13 de diciembre de 2026</small></div></dialog><dialog id="privacidad" aria-labelledby="tit-privacidad"><div class="legalhead"><h2 id="tit-privacidad">Política de privacidad</h2><button type="button" autofocus onclick="this.closest('dialog').close()">Cerrar</button></div><div class="contenido"><h3>Quién trata tus datos</h3><p>Nou Stil Grafic, S.L. · NIF B96225206<br>Carretera Masia del Juez, 121, 46909 Torrent (València), España.<br><a href="mailto:stilgrafic@hotmail.com">stilgrafic@hotmail.com</a> · <a href="tel:+34961554099">961 554 099</a></p>
+<h3>Uso de la web y presupuestos</h3>
+<p>Esta web informa sobre los servicios de la imprenta. Puedes solicitar un presupuesto sin compromiso. Enviar el formulario no confirma un pedido ni genera una obligación de pago. Antes de contratar, revisa las características del trabajo, el precio total, los plazos, la entrega y las condiciones aplicables.</p>
+<p>Usa el formulario para consultas relacionadas con nuestros servicios. No envíes contenido ilícito, archivos dañinos ni información para cuya comunicación carezcas de autorización.</p>
+<h3>Propiedad intelectual e industrial</h3>
+<p>Las marcas, textos, imágenes, vídeos y diseños pertenecen a sus respectivos titulares. Su publicación no concede una licencia general para reproducirlos, distribuirlos o modificarlos. Se respetan los usos permitidos por ley y las licencias de los recursos de terceros.</p>
+<h3>Archivos de clientes y confidencialidad</h3>
+<p>Al enviarnos un diseño conservas tus derechos sobre él. Necesitamos poder abrirlo y revisarlo para preparar la oferta y, si contratas el trabajo, reproducirlo en la medida necesaria para realizarlo. Asegúrate de contar con los permisos correspondientes. El envío no nos autoriza a publicar tu diseño como muestra ni a utilizarlo en publicidad.</p>
+<p>Los materiales del cliente se tratan como confidenciales. El acceso se limita a las personas y proveedores que lo necesitan para el trabajo, sin perjuicio de las obligaciones legales.</p>
+<h3>Disponibilidad y enlaces externos</h3>
+<p>El servicio puede interrumpirse por mantenimiento o incidencias. Si no puedes enviar una solicitud, contacta con nosotros por teléfono o correo. Los sitios enlazados, como Google Maps, gestionan sus propios contenidos y condiciones. Si detectas un enlace inadecuado, avísanos para que podamos revisarlo. Estas condiciones no limitan las responsabilidades que nos correspondan por ley.</p>
+<h3>Consultas, reclamaciones y legislación aplicable</h3>
+<p>Puedes presentar una reclamación a través de los datos de contacto indicados al inicio. Se aplica la legislación española, sin perjuicio de las normas imperativas que te protejan. En caso de conflicto, serán competentes los juzgados y tribunales que determine la ley, respetando los derechos de las personas consumidoras, incluido el fuero de su domicilio cuando corresponda.</p><small>Actualizado el 13 de diciembre de 2026</small></div></dialog><dialog id="privacidad" aria-labelledby="tit-privacidad"><div class="legalhead"><h2 id="tit-privacidad">Política de privacidad</h2><button type="button" autofocus onclick="this.closest('dialog').close()">Cerrar</button></div><div class="contenido"><h3>Quién trata tus datos</h3><p>Nou Stil Grafic, S.L. · NIF B96225206<br>Carretera Masia del Juez, 121, 46909 Torrent (València), España.<br><a href="mailto:stilgrafic@hotmail.com">stilgrafic@hotmail.com</a> · <a href="tel:+34961554099">961 554 099</a></p>
 <h3>Por qué pedimos estos datos</h3><p>Usamos tu nombre, correo, producto y cantidad para preparar y responder a tu solicitud. Sin esos datos no podemos tramitarla por el formulario. El teléfono, la fecha, los detalles técnicos, el mensaje y el archivo son opcionales. No enviamos publicidad ni tomamos decisiones automatizadas sobre ti.</p>
 <p>Si solicitas un presupuesto para ti, aplicamos medidas precontractuales a petición tuya (art. 6.1.b del RGPD). Si representas a una empresa, tratamos tus datos profesionales por interés legítimo en gestionar la relación con ella (art. 6.1.f del RGPD y art. 19 de la LOPDGDD). Usamos los datos técnicos de conexión por interés legítimo en mantener la seguridad y disponibilidad del sitio.</p>
-<h3>Quién puede recibir la información</h3><p>GitHub Pages aloja esta web y puede registrar datos técnicos como la IP. Formspree recibe el formulario y los adjuntos al enviarlos. Microsoft presta el servicio de correo. Si el trabajo requiere colaboración externa, podremos facilitar a proveedores de impresión o acabados únicamente los datos necesarios para valorarlo. También podremos comunicar datos cuando la ley lo exija.</p>
-<h3>Transferencias internacionales</h3><p>Formspree aloja el servicio en Estados Unidos y declara utilizar cláusulas contractuales tipo de la Comisión Europea como encargado. Puedes consultar su <a href="https://formspree.io/security/" target="_blank" rel="noreferrer">información de seguridad</a>. GitHub y Microsoft también pueden tratar datos fuera del Espacio Económico Europeo. Consulta sus avisos de <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">GitHub</a> y <a href="https://privacy.microsoft.com/es-es/privacystatement" target="_blank" rel="noreferrer">Microsoft</a>. Puedes pedirnos información y copia de las garantías aplicables por correo.</p>
-<h3>Cuánto tiempo los conservamos</h3><p>Si no aceptas el presupuesto, conservamos los datos de la solicitud hasta 12 meses desde nuestra última comunicación sobre ese presupuesto. Eliminaremos antes los archivos que dejen de ser necesarios. Si lo aceptas, usaremos los datos necesarios para ejecutar el pedido y cumplir las obligaciones fiscales y contables. Cuando proceda, los datos quedarán bloqueados durante los plazos legales de responsabilidad y después se destruirán.</p>
+<h3>Pedidos y archivos para imprimir</h3>
+<p>Si aceptas la oferta, utilizamos los datos necesarios para producir y entregar el pedido, gestionar el cobro y atender incidencias conforme al contrato (art. 6.1.b del RGPD) o, para contactos de empresas, al interés legítimo indicado antes. La facturación y las obligaciones fiscales y contables se basan en el cumplimiento de obligaciones legales (art. 6.1.c).</p>
+<p>Para pedir precio, envía una muestra sin datos personales de terceros. Sustituye por ejemplos los nombres, fotografías, direcciones y códigos que identifiquen a personas. No adjuntes información sensible. Si el trabajo requiere datos reales, contacta con nosotros antes de enviarlos para acordar el canal y las condiciones de entrega.</p>
+<p>Si nos encargas tratar datos de terceros por cuenta de tu organización, esta determina la finalidad del tratamiento. Cuando actuamos como encargados, el trabajo se rige por un acuerdo de encargo y por las instrucciones documentadas del responsable. Esto incluye la confidencialidad, la seguridad, la autorización de subencargados y la devolución o supresión de los datos al finalizar el servicio.</p>
+<h3>Quién recibe los datos</h3>
+<p>GitHub Pages aloja la web y registra información técnica de conexión, como la dirección IP. Formspree recibe los campos del formulario y los adjuntos cuando pulsas «Enviar solicitud». Microsoft presta el servicio de correo. Si el trabajo lo requiere, pueden intervenir profesionales de impresión y acabados, mensajerías y asesores fiscales o contables. Solo se facilita la información necesaria para su función. También atenderemos las comunicaciones exigidas por ley.</p>
+<h3>Transferencias internacionales</h3>
+<p>El uso de estos servicios puede implicar transferencias fuera del Espacio Económico Europeo, en particular a Estados Unidos. <a href="https://formspree.io/security/" target="_blank" rel="noreferrer">Formspree</a> indica que aloja sus servicios en Estados Unidos y utiliza cláusulas contractuales tipo de la Comisión Europea como encargado.</p>
+<p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">GitHub</a> indica que, con carácter general, utiliza cláusulas contractuales tipo. <a href="https://www.microsoft.com/es-es/privacy/privacystatement" target="_blank" rel="noreferrer">Microsoft</a> describe, según el destino y servicio, decisiones de adecuación y cláusulas contractuales tipo. Puedes solicitarnos información sobre las garantías aplicables a tu caso y una copia de ellas en la dirección de correo indicada al inicio.</p>
+<h3>Cuánto tiempo conservamos los datos</h3>
+<p><strong>Presupuestos no aceptados.</strong> Hasta 12 meses desde la última comunicación sobre la solicitud. Los archivos que dejen de ser necesarios se eliminan antes.</p>
+<p><strong>Pedidos y diseños.</strong> Durante la preparación, entrega y resolución de incidencias del trabajo. Al finalizar, eliminamos los archivos de producción que ya no sean necesarios. Cuando actuamos por cuenta de otra organización, los devolvemos o eliminamos según sus instrucciones y el acuerdo aplicable, salvo obligación legal de conservación.</p>
+<p><strong>Documentación mercantil y fiscal.</strong> Para los libros, correspondencia, documentos y justificantes sujetos al artículo 30 del Código de Comercio, el plazo general es de seis años desde el último asiento en los libros. En materia tributaria rigen los plazos legales de prescripción, generalmente cuatro años, sujetos a interrupciones y supuestos especiales. Si concurren varias obligaciones, se respeta el plazo aplicable más largo. Estos plazos no se aplican automáticamente a los diseños.</p>
+<p><strong>Datos técnicos.</strong> Los registros de conexión se conservan según los criterios de seguridad del proveedor de alojamiento durante el tiempo necesario para detectar y resolver incidencias. La preferencia de cookies se conserva durante seis meses. Cuando proceda el bloqueo de datos, estos se reservarán para atender responsabilidades durante los plazos legales y se destruirán al finalizar dichos plazos.</p>
 <h3>Cómo ejercer tus derechos</h3><p>Escribe a <a href="mailto:stilgrafic@hotmail.com">stilgrafic@hotmail.com</a> o al domicilio indicado para solicitar acceso, rectificación, supresión, limitación, oposición o portabilidad cuando corresponda. Puedes oponerte al tratamiento basado en interés legítimo por motivos relacionados con tu situación. También puedes reclamar ante la <a href="https://www.aepd.es/" target="_blank" rel="noreferrer">Agencia Española de Protección de Datos</a>.</p><small>Actualizado el 13 de diciembre de 2026</small></div></dialog><dialog id="cookies" aria-labelledby="tit-cookies"><div class="legalhead"><h2 id="tit-cookies">Política de cookies</h2><button type="button" autofocus onclick="this.closest('dialog').close()">Cerrar</button></div><div class="contenido"><p>Las cookies son pequeños archivos que un sitio puede guardar en tu navegador. Otras tecnologías permiten guardar o consultar información en el dispositivo.</p>
 <h3>Al visitar esta página</h3><p>Esta web no utiliza cookies de analítica ni de publicidad. Puedes navegar y pedir presupuesto sin aceptar cookies. Las fuentes, los iconos y el vídeo se sirven desde el propio sitio. El alojamiento puede registrar datos de conexión para proteger el servicio.</p>
-<h3>Cookie de preferencia</h3><p>Si pulsas «Aceptar», guardamos una cookie propia llamada <strong>ns_aviso_v1</strong> con el valor «1» durante seis meses en este navegador. Solo sirve para ocultar el aviso. No contiene un identificador individual. Si pulsas «Rechazar», cerramos el aviso sin guardar tu elección y volverá a aparecer al recargar la página.</p><p>Puedes retirar tu consentimiento en cualquier momento desde «Configurar cookies», al pie de la página. Pulsa «Rechazar» para borrar la cookie y seguir navegando.</p><h3>Servicios externos</h3><p>El mapa no se carga al visitar la web. Si abres Google Maps se aplicará la <a href="https://policies.google.com/technologies/cookies?hl=es" target="_blank" rel="noreferrer">política de cookies de Google</a>. El formulario conecta con Formspree al enviar la solicitud. Puedes consultar los detalles en nuestra política de privacidad.</p>
+<h3>Qué guarda este sitio</h3>
+<p>Nou Stil Grafic, S.L. utiliza una cookie técnica propia para recordar tu respuesta al aviso. Tanto «Aceptar» como «Rechazar» guardan tu elección. Ninguna opción activa publicidad o medición de visitas.</p>
+<table class="ns-table"><caption>Cookie de preferencias</caption><tbody>
+<tr><th scope="row">Nombre</th><td>ns_aviso_v1</td></tr>
+<tr><th scope="row">Titular</th><td>Nou Stil Grafic, S.L.</td></tr>
+<tr><th scope="row">Tipo</th><td>Propia, técnica y persistente</td></tr>
+<tr><th scope="row">Finalidad</th><td>Recordar tu elección para no repetir el aviso.</td></tr>
+<tr><th scope="row">Valor</th><td>1 si aceptas y 0 si rechazas. No incluye un identificador individual.</td></tr>
+<tr><th scope="row">Duración</th><td>6 meses desde la última elección en este navegador, salvo borrado anterior.</td></tr>
+</tbody></table>
+<h3>Cómo cambiar o borrar la elección</h3>
+<p>Abre «Configurar cookies» al pie de la página y elige de nuevo. Para eliminar la cookie, pulsa «Borrar preferencia». En ese caso el aviso se mostrará en la siguiente visita. Si cierras el aviso con la tecla Escape, no se modifica lo que ya hayas elegido. Si tu navegador bloquea las cookies, es posible que el aviso vuelva a aparecer.</p>
+<h3>Servicios externos</h3><p>El mapa no se carga al visitar la web. Si abres Google Maps se aplicará la <a href="https://policies.google.com/technologies/cookies?hl=es" target="_blank" rel="noreferrer">política de cookies de Google</a>. El formulario conecta con Formspree al enviar la solicitud. Puedes consultar los detalles en nuestra política de privacidad.</p>
 <h3>Opciones del navegador</h3><p>Puedes revisar, bloquear o eliminar los datos almacenados desde los ajustes de privacidad de tu navegador. Para consultas, escribe a <a href="mailto:stilgrafic@hotmail.com">stilgrafic@hotmail.com</a>.</p><small>Actualizado el 13 de diciembre de 2026</small></div></dialog><script>
 document.querySelectorAll('[data-doc]').forEach(b=>b.onclick=()=>{
  const d=document.getElementById(b.dataset.doc); d.showModal(); d.scrollTop=0;
@@ -1180,7 +1219,8 @@ document.querySelectorAll('[data-doc]').forEach(b=>b.onclick=()=>{
   </script>
 <aside id="ns-banner" aria-labelledby="ns-titulo" hidden>
   <div><h2 id="ns-titulo">Preferencias de cookies</h2>
-  <p>¿Nos permites guardar una cookie para ocultar este aviso durante seis meses? Si la rechazas, volverá a aparecer al recargar la página. No usamos cookies de publicidad ni de análisis. <button class="legal" type="button" id="ns-leer" aria-haspopup="dialog" aria-controls="cookies">Política de cookies</button></p></div>
+  <p>No usamos cookies de publicidad ni de análisis. Tanto si aceptas como si rechazas, una cookie técnica recordará tu elección durante seis meses. <button class="legal" type="button" id="ns-leer" aria-haspopup="dialog" aria-controls="cookies">Política de cookies</button></p>
+  <p id="ns-estado" hidden></p><button id="ns-borrar" type="button" class="legal" hidden>Borrar preferencia</button></div>
   <div class="ns-actions"><button type="button" id="ns-rechazar">Rechazar</button><button type="button" id="ns-aceptar">Aceptar</button></div>
 </aside>
 <script>
@@ -1198,7 +1238,7 @@ document.querySelectorAll('[data-doc]').forEach(b=>b.onclick=()=>{
    expiry.setUTCMonth(expiry.getUTCMonth()+7,0);
    expiry.setUTCDate(Math.min(day,expiry.getUTCDate()));
    try {
-     document.cookie=key+'='+(accept?'1; Expires='+expiry.toUTCString():'; Max-Age=0')+attrs;
+     document.cookie=key+'='+(accept===null?'; Max-Age=0':(accept?'1':'0')+'; Expires='+expiry.toUTCString())+attrs;
    } catch {}
    banner.hidden=true;
    if(openedFromFooter) settings.focus({preventScroll:true});
@@ -1206,12 +1246,23 @@ document.querySelectorAll('[data-doc]').forEach(b=>b.onclick=()=>{
  byId('ns-leer').onclick=()=>{const d=byId('cookies');d.showModal();d.scrollTop=0;};
  byId('ns-aceptar').onclick=()=>choose(true);
  byId('ns-rechazar').onclick=()=>choose(false);
+ function preference(){
+   try{
+     const pair=document.cookie.split(';').map(x=>x.trim()).find(x=>x===key+'=1'||x===key+'=0');
+     return pair ? pair.slice(-1) : null;
+   }catch{return null;}
+ }
  settings.hidden=false;
- settings.onclick=()=>{openedFromFooter=true;banner.hidden=false;byId('ns-leer').focus({preventScroll:true});};
+ byId('ns-borrar').onclick=()=>choose(null);
+ settings.onclick=()=>{
+   openedFromFooter=true;
+   const val=preference();
+   byId('ns-estado').textContent=val==='1'?'Elegiste aceptar.':'Elegiste rechazar.';
+   byId('ns-estado').hidden=byId('ns-borrar').hidden=val===null;
+   banner.hidden=false;byId('ns-leer').focus({preventScroll:true});
+ };
  banner.onkeydown=e=>{if(e.key==='Escape'){banner.hidden=true;if(openedFromFooter)settings.focus();}};
- let saved=false;
- try{saved=document.cookie.split(';').some(c=>c.trim()===key+'=1');}catch{}
- banner.hidden=saved;
+ banner.hidden=preference()!==null;
 })();
 </script>
 </body>
