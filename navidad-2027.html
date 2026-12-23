@@ -43,13 +43,13 @@ header::before,header::after{content:"✦";font-size:16px;color:var(--gold)}
 h1{font:normal clamp(38px,5vw,63px)/.95 Georgia,'Times New Roman',serif;letter-spacing:-.05em;margin:0;color:var(--red)}
 h1 .accent{display:block;color:#815c2e;font:italic clamp(24px,3vw,34px)/1.2 Georgia,serif;letter-spacing:-.03em;margin-top:8px}
 h1 strong{display:block;font:normal clamp(63px,8vw,95px)/1 Georgia,serif;color:var(--red);letter-spacing:-.07em;margin-top:1px}
-.page p{font-size:16px;line-height:1.55;max-width:31ch;margin:17px 0 14px}
+.page p{font:italic 20px/1.42 Georgia,'Times New Roman',serif;color:#604528;max-width:31ch;margin:16px 0 14px}
 .signature{width:65px;height:auto;margin-top:5px}
 .controls{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
 button{color:#4d2a13;background:linear-gradient(135deg,#f9e9b5,#dcb15e);border:1px solid #e5c986;border-radius:100px;padding:12px 24px;font:700 15px Arial,sans-serif;cursor:pointer;min-height:48px;box-shadow:0 5px 16px #071b1670}
 button:hover{background:#f8e5aa}button:focus-visible{outline:3px solid white;outline-offset:4px}
 #snow-toggle{background:transparent;color:#efe0bb;box-shadow:none;border:1px solid #c9ab71aa;font-weight:400;font-size:13px;padding:11px 15px}
-footer{color:#d7cdb5;font-size:12px;text-align:center}
+footer{color:#d7cdb5;font-size:12px;text-align:center;line-height:1.75}.web-link{color:#f3d996;font-size:14px;text-decoration:underline;text-underline-offset:3px}.web-link:hover{color:white}.web-link:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}
 .snow span{position:absolute;left:var(--x);top:-24px;width:var(--sz);height:var(--sz);border-radius:50%;box-shadow:0 0 7px #ffffff80;background:#fff9ed;opacity:var(--o);animation:fall var(--dur) var(--delay) linear infinite}
 .snow span.gold{background:#f5d686;box-shadow:0 0 8px #f4d182}
@@ -57,8 +57,8 @@ footer{color:#d7cdb5;font-size:12px;text-align:center}
 @keyframes twinkle{0%,30%{opacity:.42;filter:drop-shadow(0 0 0 #f6d590)}100%{opacity:1;filter:drop-shadow(0 0 8px #ffd77d)}}
 @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 body.paused .snow span,body.paused .star{animation-play-state:paused}
-@media(max-width:670px){main{padding:21px 14px;gap:17px;overflow:hidden}.scene{width:min(100%,430px)}.book{height:clamp(440px,118vw,540px);transform:none}.page,.flap{width:100%;left:0}.front{padding:24px 20px 22px}.book.open .flap{transform:rotateY(-180deg)}.cover-title{font-size:53px}.page{padding:28px 24px}.page h1{font-size:47px}.page h1 strong{font-size:78px}.page p{font-size:15px}.flourish{margin-bottom:10px}.signature{width:61px}}
-@media(max-width:350px){.page h1{font-size:40px}.page h1 strong{font-size:65px}.page p{font-size:14px}.page{padding:24px}}
+@media(max-width:670px){main{padding:21px 14px;gap:17px;overflow:hidden}.scene{width:min(100%,430px)}.book{height:clamp(470px,130vw,540px);transform:none}.page,.flap{width:100%;left:0}.front{padding:24px 20px 22px}.book.open .flap{transform:rotateY(-180deg)}.cover-title{font-size:53px}.page{padding:28px 24px}.page h1{font-size:47px}.page h1 strong{font-size:78px}.page p{font-size:18px}.flourish{margin-bottom:10px}.signature{width:61px}}
+@media(max-width:350px){.page h1{font-size:40px}.page h1 strong{font-size:65px}.page p{font-size:16px}.page{padding:24px}}
 @media(prefers-reduced-motion:reduce){.book,.flap{transition:none}.book.open .reveal,.star,.snow span{animation:none}.snow{display:none}#snow-toggle{display:none}}
 .lights{position:absolute;inset:0;pointer-events:none;z-index:-1}.lights i{position:absolute;left:var(--lx);top:var(--ly);width:5px;height:5px;border-radius:50%;background:#fff7c5;box-shadow:0 0 7px 3px #ffd36d,0 0 18px 4px #ffae4490;animation:twinkle var(--t) var(--d) ease-in-out infinite alternate}.back .lights{z-index:0}.back p{position:relative;z-index:1}body.paused .lights i{animation-play-state:paused}@media(prefers-reduced-motion:reduce){.lights i{animation:none}}
 </style>
@@ -85,7 +85,7 @@ body.paused .snow span,body.paused .star{animation-play-state:paused}
 </div>
 </div>
 <div class="controls"><button id="toggle" type="button" aria-expanded="false" aria-controls="message">Obrir la felicitació</button><button type="button" id="snow-toggle" aria-pressed="false">Aturar la neu</button></div>
-<footer>Nou Stil Gràfic · Torrent (València)</footer>
+<footer>Nou Stil Gràfic · Torrent (València)<br><a class="web-link" href="https://noustilgrafic.github.io/imprenta-web/" target="_blank" rel="noopener noreferrer">Visiteu la nostra web</a></footer>
 <noscript><style>.flap{display:none}.book{transform:none}.page{left:25%}.controls{display:none}@media(max-width:670px){.page{left:0}}</style></noscript>
 </main>
 <script>
